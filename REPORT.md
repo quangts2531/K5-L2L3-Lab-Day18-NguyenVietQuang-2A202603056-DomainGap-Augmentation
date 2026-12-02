@@ -3,7 +3,7 @@
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
 Mã số: 2A202603056
-Link fork GitHub: https://github.com/quangts2531/K5-L2-DAY18-NguyenVietQuang-2A202603056-DomainGapAugmentation
+Link fork GitHub: https://github.com/quangts2531/K5-L2L3-Lab-Day18-NguyenVietQuang-2A202603056-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): toàn bộ baseline và thu1–thu4 chạy bằng CLI trên local GPU 0 (GTX 1650). Notebook đã chỉnh cấu hình nhưng không dùng để chạy trên Colab.
 
 ## 1. Dữ liệu và rà nhãn
