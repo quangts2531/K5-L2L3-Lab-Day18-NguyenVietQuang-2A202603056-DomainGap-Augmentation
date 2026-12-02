@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: 200 ảnh mô phỏng tăng độ phủ bối cảnh và cải thiện AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

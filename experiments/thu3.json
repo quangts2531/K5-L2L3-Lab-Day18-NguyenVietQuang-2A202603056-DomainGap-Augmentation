@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: lật ngang giúp mô hình thích nghi với hướng xe mà không đổi vị trí box.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

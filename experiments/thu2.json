@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: 100 ảnh mô phỏng giữ được lợi ích đa dạng miền với ít dữ liệu hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
